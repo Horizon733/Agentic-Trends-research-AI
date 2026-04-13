@@ -1,0 +1,42 @@
+# Standard Ignores
+venv
+.venv
+__pycache__/
+.DS_Store
+.vscode/
+.history/
+.pytype/
+.pytest_cache/
+.idea/
+.streamlit/
+.ipynb_checkpoints/
+
+# AI ignores
+chroma_db/
+archive/
+
+
+env.example
+.python-version
+
+# mlflow
+mlruns/
+mlartifacts/
+
+# pytest html report
+assets/
+.report.json
+report.html
+
+# vector store
+qdrant/
+qdrant_storage/
+
+# traftrafilatura
+htmlbackup/
+txtfiles/
+
+# Build files
+build/
+
+custom/chat.py

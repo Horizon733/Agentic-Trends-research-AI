@@ -1,0 +1,9 @@
+streamlit
+pydantic
+pydantic-ai
+PyPDF2
+ddgs
+Pillow
+requests
+chromadb
+sentence-transformers
